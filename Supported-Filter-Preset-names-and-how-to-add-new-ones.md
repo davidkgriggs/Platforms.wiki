@@ -1,6 +1,6 @@
 Below is a list of the supported Filter Preset names, to add more please raise a GitHub issue here requesting it: https://github.com/davidkgriggs/Platforms/issues
 
-PC Platforms:
+**PC Platforms:**
 * Amazon Games
 * Battle.net
 * Bethesda
@@ -17,12 +17,12 @@ PC Platforms:
 * xCloud
 * Xbox Cloud Gaming
 
-Consoles:
-Third Generation:
+**Consoles:**
+**Third Generation:**
 * Nintendo Entertainment System
 * NES
 
-Fourth Generation:
+**Fourth Generation:**
 * SEGA Genesis
 * SEGA Mega Drive
 * Nintendo Game Boy
@@ -30,7 +30,7 @@ Fourth Generation:
 * Super Nintendo Entertainment System
 * SNES
 
-Fifth Generation:
+**Fifth Generation:**
 * SEGA Saturn
 * Sony Playstation
 * PS1
@@ -40,7 +40,7 @@ Fifth Generation:
 * Game Boy Color
 * GBC
 
-Sixth Generation:
+**Sixth Generation:**
 * SEGA Dreamcast
 * Playstation 2
 * PS2
@@ -55,7 +55,7 @@ Sixth Generation:
 * Playstation Portable
 * PSP
 
-Seventh Generation:
+**Seventh Generation:**
 * Xbox 360
 * Playstation 3
 * PS3
@@ -64,7 +64,7 @@ Seventh Generation:
 * Nintendo 3DS
 * N3DS
 
-Eighth Generation:
+**Eighth Generation:**
 * Nintendo Wii U
 * Wii U
 * Playstation 4
@@ -76,7 +76,7 @@ Eighth Generation:
 * PS5
 * Xbox Series
 
-Other:
+**Other:**
 * PC
 * PC (Windows)
 * Games
