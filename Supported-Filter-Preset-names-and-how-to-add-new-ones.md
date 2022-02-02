@@ -1,83 +1,83 @@
 Below is a list of the supported Filter Preset names, to add more please raise a GitHub issue here requesting it: https://github.com/davidkgriggs/Platforms/issues
 
 PC Platforms:
-Amazon Games
-Battle.net
-Bethesda
-Epic
-Fanatical
-GOG
-Humble
-itch.io
-Origin
-Rockstar Games
-Steam
-Ubisoft Connect
-Xbox Games
-xCloud
-Xbox Cloud Gaming
+* Amazon Games
+* Battle.net
+* Bethesda
+* Epic
+* Fanatical
+* GOG
+* Humble
+* itch.io
+* Origin
+* Rockstar Games
+* Steam
+* Ubisoft Connect
+* Xbox Games
+* xCloud
+* Xbox Cloud Gaming
 
 Consoles:
 Third Generation:
-Nintendo Entertainment System
-NES
+* Nintendo Entertainment System
+* NES
 
 Fourth Generation:
-SEGA Genesis
-SEGA Mega Drive
-Nintendo Game Boy
-Game Boy
-Super Nintendo Entertainment System
-SNES
+* SEGA Genesis
+* SEGA Mega Drive
+* Nintendo Game Boy
+* Game Boy
+* Super Nintendo Entertainment System
+* SNES
 
 Fifth Generation:
-SEGA Saturn
-Sony Playstation
-PS1
-Nintendo 64
-N64
-Nintendo Game Boy Color
-Game Boy Color
-GBC
+* SEGA Saturn
+* Sony Playstation
+* PS1
+* Nintendo 64
+* N64
+* Nintendo Game Boy Color
+* Game Boy Color
+* GBC
 
 Sixth Generation:
-SEGA Dreamcast
-Playstation 2
-PS2
-Nintendo GameCube
-GameCube
-Nintendo Game Boy Advance
-Game Boy Advance
-GBA
-Xbox
-Nintendo DS
-NDS
-Playstation Portable
-PSP
+* SEGA Dreamcast
+* Playstation 2
+* PS2
+* Nintendo GameCube
+* GameCube
+* Nintendo Game Boy Advance
+* Game Boy Advance
+* GBA
+* Xbox
+* Nintendo DS
+* NDS
+* Playstation Portable
+* PSP
 
 Seventh Generation:
-Xbox 360
-Playstation 3
-PS3
-Nintendo Wii
-Wii
-Nintendo 3DS
-N3DS
+* Xbox 360
+* Playstation 3
+* PS3
+* Nintendo Wii
+* Wii
+* Nintendo 3DS
+* N3DS
 
 Eighth Generation:
-Nintendo Wii U
-Wii U
-Playstation 4
-PS4
-Xbox One
-Nintendo Switch
-Switch
-Playstation 5
-PS5
-Xbox Series
+* Nintendo Wii U
+* Wii U
+* Playstation 4
+* PS4
+* Xbox One
+* Nintendo Switch
+* Switch
+* Playstation 5
+* PS5
+* Xbox Series
 
 Other:
-PC
-PC (Windows)
-Games
-Media
+* PC
+* PC (Windows)
+* Games
+* Media
