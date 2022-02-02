@@ -1,6 +1,6 @@
 Below is a list of the supported Filter Preset names, to add more please raise a GitHub issue here requesting it: https://github.com/davidkgriggs/Platforms/issues
 
-**PC Platforms:**
+### PC Platforms:
 * Amazon Games
 * Battle.net
 * Bethesda
@@ -17,7 +17,7 @@ Below is a list of the supported Filter Preset names, to add more please raise a
 * xCloud
 * Xbox Cloud Gaming
 
-**Consoles:**
+### Consoles:
 **Third Generation:**
 * Nintendo Entertainment System
 * NES
@@ -76,7 +76,7 @@ Below is a list of the supported Filter Preset names, to add more please raise a
 * PS5
 * Xbox Series
 
-**Other:**
+### Other:
 * PC
 * PC (Windows)
 * Games
